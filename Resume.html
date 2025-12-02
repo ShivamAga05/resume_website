@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shivam Agarwal - Resume</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Shivam Agarwal</h1>
+        <p>Senior Analyst at Ernst & Young LLP | Full Stack Developer</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>General Information</h2>
+            <p><strong>Name:</strong> Shivam Agarwal</p>
+            <p><strong>DOB:</strong> 05/10/2003</p>
+            <p><strong>Age:</strong> 22</p>
+            <p><strong>Nationality:</strong> Indian</p>
+            <p><strong>Total Experience:</strong> 7 months</p>
+            <p><strong>Current Company:</strong> Ernst & Young LLP</p>
+            <p><strong>Email:</strong> Shivam.Agarwal1@in.ey.com</p>
+            <p><strong>Phone:</strong> 7419005829</p>
+            <p><strong>Location:</strong> New Delhi</p>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <p><strong>B.Tech CSE</strong> (2021-2025) - Manipal University Jaipur</p>
+        </div>
+
+        <div class="section">
+            <h2>Work Experience</h2>
+            <h3>Ernst & Young LLP (Oct 2025 - Present)</h3>
+            <p>Senior Analyst</p>
+
+            <h3>Itinker (June 2024 - Dec 2024)</h3>
+            <p>Full Stack Developer Intern</p>
+        </div>
+
+        <div class="section">
+            <h2>Certifications</h2>
+            <ul>
+                <li>NPTEL - Design & Analysis of Algorithms</li>
+                <li>AWS Cloud Technical Essentials (Coursera)</li>
+                <li>IBM Introduction to DevOps (Coursera)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Projects</h2>
+            <h3>FairCado (2024)</h3>
+            <ul>
+                <li>Developed scalable backend services using Go.</li>
+                <li>Implemented Redis caching and real-time data handling.</li>
+                <li>Optimized PostgreSQL performance.</li>
+                <li>Created WhatsApp chatbot & multilingual support.</li>
+            </ul>
+
+            <h3>NIMMS Project</h3>
+            <ul>
+                <li>Created & corrected FAT report.</li>
+                <li>Performed remote network device health checks.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Languages</h2>
+            <p>English - Good</p>
+            <p>Hindi - Good</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact Me</h2>
+            <form class="contact-form" onsubmit="return submitForm(event)">
+                <input type="text" id="name" placeholder="Your Name" required />
+                <input type="email" id="email" placeholder="Your Email" required />
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <p id="form-status"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
